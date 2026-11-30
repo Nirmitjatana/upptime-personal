@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "75.44%",
-    "time": 440,
-    "timeDay": 508,
-    "timeWeek": 398,
-    "timeMonth": 538,
+    "time": 441,
+    "timeDay": 336,
+    "timeWeek": 430,
+    "timeMonth": 521,
     "timeYear": 483,
     "dailyMinutesDown": {
       "2026-05-10": 511,
@@ -121,10 +121,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 344,
-    "timeDay": 484,
-    "timeWeek": 394,
-    "timeMonth": 508,
+    "time": 343,
+    "timeDay": 287,
+    "timeWeek": 412,
+    "timeMonth": 493,
     "timeYear": 385,
     "dailyMinutesDown": {}
   },
@@ -134,7 +134,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.spikeapp.tech.ico",
     "slug": "spike-app",
     "status": "down",
-    "uptime": "10.13%",
+    "uptime": "10.12%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -145,7 +145,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-29": 329,
+      "2026-11-30": 360,
+      "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
@@ -508,8 +509,7 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
-      "2025-11-30": 1440
+      "2025-12-01": 1440
     }
   },
   {
@@ -524,10 +524,10 @@
     "uptimeMonth": "99.56%",
     "uptimeYear": "98.12%",
     "time": 591,
-    "timeDay": 606,
-    "timeWeek": 503,
-    "timeMonth": 587,
-    "timeYear": 580,
+    "timeDay": 471,
+    "timeWeek": 495,
+    "timeMonth": 556,
+    "timeYear": 578,
     "dailyMinutesDown": {
       "2026-07-25": 81,
       "2026-07-26": 180,
@@ -598,10 +598,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 390,
-    "timeDay": 377,
-    "timeWeek": 344,
-    "timeMonth": 480,
+    "time": 391,
+    "timeDay": 298,
+    "timeWeek": 321,
+    "timeMonth": 466,
     "timeYear": 446,
     "dailyMinutesDown": {
       "2026-05-19": 79
