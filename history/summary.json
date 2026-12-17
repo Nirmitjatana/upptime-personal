@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "75.44%",
-    "time": 448,
-    "timeDay": 871,
-    "timeWeek": 474,
-    "timeMonth": 447,
+    "time": 446,
+    "timeDay": 704,
+    "timeWeek": 482,
+    "timeMonth": 450,
     "timeYear": 487,
     "dailyMinutesDown": {
       "2026-05-10": 511,
@@ -121,9 +121,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 350,
-    "timeDay": 513,
-    "timeWeek": 390,
+    "time": 351,
+    "timeDay": 443,
+    "timeWeek": 388,
     "timeMonth": 376,
     "timeYear": 392,
     "dailyMinutesDown": {}
@@ -145,7 +145,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 130,
+      "2026-12-17": 185,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -517,16 +517,16 @@
     "url": "https://www.covid19india.org/",
     "icon": "https://icons.duckduckgo.com/ip3/www.covid19india.org.ico",
     "slug": "covid-19-india",
-    "status": "down",
+    "status": "up",
     "uptime": "99.64%",
-    "uptimeDay": "85.08%",
-    "uptimeWeek": "91.35%",
-    "uptimeMonth": "98.01%",
-    "uptimeYear": "98.01%",
+    "uptimeDay": "81.32%",
+    "uptimeWeek": "90.81%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "98.00%",
     "time": 577,
-    "timeDay": 429,
-    "timeWeek": 475,
-    "timeMonth": 520,
+    "timeDay": 459,
+    "timeWeek": 477,
+    "timeMonth": 519,
     "timeYear": 576,
     "dailyMinutesDown": {
       "2026-07-27": 128,
@@ -585,7 +585,7 @@
       "2026-10-30": 185,
       "2026-12-13": 657,
       "2026-12-16": 215,
-      "2026-12-17": 0
+      "2026-12-17": 54
     }
   },
   {
@@ -600,9 +600,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 398,
-    "timeDay": 725,
-    "timeWeek": 396,
-    "timeMonth": 369,
+    "timeDay": 604,
+    "timeWeek": 407,
+    "timeMonth": 373,
     "timeYear": 450,
     "dailyMinutesDown": {
       "2026-05-19": 79
