@@ -145,7 +145,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 213,
+      "2026-12-20": 508,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -517,17 +517,17 @@
     "url": "https://www.covid19india.org/",
     "icon": "https://icons.duckduckgo.com/ip3/www.covid19india.org.ico",
     "slug": "covid-19-india",
-    "status": "down",
-    "uptime": "99.60%",
-    "uptimeDay": "50.89%",
-    "uptimeWeek": "70.65%",
-    "uptimeMonth": "93.25%",
-    "uptimeYear": "97.75%",
+    "status": "up",
+    "uptime": "99.59%",
+    "uptimeDay": "32.96%",
+    "uptimeWeek": "67.73%",
+    "uptimeMonth": "92.57%",
+    "uptimeYear": "97.70%",
     "time": 577,
-    "timeDay": 422,
-    "timeWeek": 439,
-    "timeMonth": 496,
-    "timeYear": 575,
+    "timeDay": 568,
+    "timeWeek": 487,
+    "timeMonth": 508,
+    "timeYear": 576,
     "dailyMinutesDown": {
       "2026-07-31": 224,
       "2026-08-02": 129,
@@ -584,7 +584,7 @@
       "2026-12-17": 989,
       "2026-12-18": 390,
       "2026-12-19": 535,
-      "2026-12-20": 172
+      "2026-12-20": 466
     }
   },
   {
@@ -601,7 +601,7 @@
     "time": 399,
     "timeDay": 361,
     "timeWeek": 439,
-    "timeMonth": 392,
+    "timeMonth": 395,
     "timeYear": 452,
     "dailyMinutesDown": {
       "2026-05-19": 79
