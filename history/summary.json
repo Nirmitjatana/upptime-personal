@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "75.44%",
-    "time": 445,
-    "timeDay": 400,
-    "timeWeek": 475,
-    "timeMonth": 442,
-    "timeYear": 487,
+    "time": 446,
+    "timeDay": 438,
+    "timeWeek": 483,
+    "timeMonth": 431,
+    "timeYear": 488,
     "dailyMinutesDown": {
       "2026-05-10": 511,
       "2026-05-09": 1440,
@@ -122,10 +122,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 353,
-    "timeDay": 316,
-    "timeWeek": 401,
-    "timeMonth": 380,
-    "timeYear": 392,
+    "timeDay": 369,
+    "timeWeek": 403,
+    "timeMonth": 376,
+    "timeYear": 393,
     "dailyMinutesDown": {}
   },
   {
@@ -134,7 +134,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.spikeapp.tech.ico",
     "slug": "spike-app",
     "status": "down",
-    "uptime": "10.02%",
+    "uptime": "10.01%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -145,7 +145,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 232,
+      "2026-12-22": 249,
+      "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -508,8 +509,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   },
   {
@@ -517,19 +517,18 @@
     "url": "https://www.covid19india.org/",
     "icon": "https://icons.duckduckgo.com/ip3/www.covid19india.org.ico",
     "slug": "covid-19-india",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
-    "uptimeDay": "48.04%",
-    "uptimeWeek": "69.57%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "69.56%",
     "uptimeMonth": "91.50%",
-    "uptimeYear": "97.65%",
+    "uptimeYear": "97.67%",
     "time": 577,
-    "timeDay": 677,
-    "timeWeek": 487,
-    "timeMonth": 509,
+    "timeDay": 376,
+    "timeWeek": 470,
+    "timeMonth": 507,
     "timeYear": 575,
     "dailyMinutesDown": {
-      "2026-08-02": 129,
       "2026-08-03": 216,
       "2026-08-04": 509,
       "2026-08-05": 131,
@@ -584,7 +583,8 @@
       "2026-12-18": 390,
       "2026-12-19": 535,
       "2026-12-20": 900,
-      "2026-12-21": 38
+      "2026-12-21": 38,
+      "2026-12-22": 0
     }
   },
   {
@@ -598,10 +598,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 399,
-    "timeDay": 509,
-    "timeWeek": 467,
-    "timeMonth": 397,
+    "time": 400,
+    "timeDay": 347,
+    "timeWeek": 475,
+    "timeMonth": 393,
     "timeYear": 452,
     "dailyMinutesDown": {
       "2026-05-19": 79
