@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "75.44%",
-    "time": 445,
-    "timeDay": 412,
-    "timeWeek": 474,
+    "time": 444,
+    "timeDay": 453,
+    "timeWeek": 406,
     "timeMonth": 441,
-    "timeYear": 488,
+    "timeYear": 489,
     "dailyMinutesDown": {
       "2026-05-10": 511,
       "2026-05-09": 1440,
@@ -121,11 +121,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 353,
-    "timeDay": 353,
-    "timeWeek": 391,
-    "timeMonth": 383,
-    "timeYear": 393,
+    "time": 354,
+    "timeDay": 485,
+    "timeWeek": 390,
+    "timeMonth": 386,
+    "timeYear": 395,
     "dailyMinutesDown": {}
   },
   {
@@ -145,7 +145,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 601,
+      "2026-12-24": 287,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -508,8 +509,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -519,14 +519,14 @@
     "slug": "covid-19-india",
     "status": "up",
     "uptime": "99.55%",
-    "uptimeDay": "38.26%",
-    "uptimeWeek": "57.25%",
+    "uptimeDay": "78.23%",
+    "uptimeWeek": "59.92%",
     "uptimeMonth": "88.66%",
     "uptimeYear": "97.48%",
     "time": 576,
-    "timeDay": 376,
-    "timeWeek": 459,
-    "timeMonth": 495,
+    "timeDay": 605,
+    "timeWeek": 493,
+    "timeMonth": 507,
     "timeYear": 575,
     "dailyMinutesDown": {
       "2026-08-04": 509,
@@ -599,10 +599,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 400,
-    "timeDay": 392,
-    "timeWeek": 468,
-    "timeMonth": 391,
-    "timeYear": 453,
+    "timeDay": 458,
+    "timeWeek": 427,
+    "timeMonth": 393,
+    "timeYear": 454,
     "dailyMinutesDown": {
       "2026-05-19": 79
     }
