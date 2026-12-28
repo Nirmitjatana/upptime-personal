@@ -13,7 +13,7 @@
     "time": 446,
     "timeDay": 482,
     "timeWeek": 443,
-    "timeMonth": 445,
+    "timeMonth": 444,
     "timeYear": 491,
     "dailyMinutesDown": {
       "2026-05-10": 511,
@@ -124,7 +124,7 @@
     "time": 356,
     "timeDay": 571,
     "timeWeek": 410,
-    "timeMonth": 387,
+    "timeMonth": 384,
     "timeYear": 398,
     "dailyMinutesDown": {}
   },
@@ -145,7 +145,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 169,
+      "2026-12-28": 280,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -519,16 +519,17 @@
     "slug": "covid-19-india",
     "status": "up",
     "uptime": "99.54%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "81.29%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "81.31%",
     "uptimeMonth": "87.19%",
-    "uptimeYear": "97.45%",
+    "uptimeYear": "97.42%",
     "time": 576,
     "timeDay": 454,
     "timeWeek": 445,
-    "timeMonth": 495,
+    "timeMonth": 496,
     "timeYear": 574,
     "dailyMinutesDown": {
+      "2026-08-04": 169,
       "2026-08-05": 131,
       "2026-08-06": 329,
       "2026-08-07": 114,
@@ -584,8 +585,7 @@
       "2026-12-21": 38,
       "2026-12-22": 837,
       "2026-12-23": 404,
-      "2026-12-26": 643,
-      "2026-12-28": 1
+      "2026-12-26": 643
     }
   },
   {
@@ -602,7 +602,7 @@
     "time": 402,
     "timeDay": 206,
     "timeWeek": 368,
-    "timeMonth": 401,
+    "timeMonth": 400,
     "timeYear": 456,
     "dailyMinutesDown": {
       "2026-05-19": 79
